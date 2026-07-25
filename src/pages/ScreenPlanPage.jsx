@@ -162,9 +162,8 @@ export default function ScreenPlanPage({ onBack }) {
       <Header onMove={moveTo} onOpenPlan={() => window.scrollTo({ top: 0, behavior: 'smooth' })} isPlanPage/>
       <main>
         <section className="plan-hero">
-          <button onClick={onBack}>← 서비스 소개로 돌아가기</button>
           <span>STOREFLOW UI BLUEPRINT</span>
-          <h1>StoreFlow의 12가지<br/>핵심 화면 구성도</h1>
+          <h1>StoreFlow의 12가지<br/>핵심 화면 구상도</h1>
           <p>현장에서 복잡한 설명 없이 바로 사용할 수 있도록,<br/>하나의 행동에 하나의 목적을 담아 화면을 설계했습니다.</p>
           <div><span><b>12</b>핵심 화면</span><span><b>4</b>하단 메뉴</span><span><b>10초</b>이슈 등록 목표</span></div>
         </section>

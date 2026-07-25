@@ -1,4 +1,38 @@
 /* Header */
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+.site h1,
+.site h2,
+.site h3,
+.site h4,
+.site h5,
+.site strong,
+.site b {
+    text-rendering: optimizeLegibility;
+}
+
+.site h1,
+.site h2 {
+    font-weight: 800;
+    letter-spacing: -0.045em;
+}
+
+.site h3,
+.site h4,
+.site h5 {
+    font-weight: 750;
+    letter-spacing: -0.025em;
+}
+
+.site p {
+    letter-spacing: -0.012em;
+}
+
 .brand-mark {
     display: grid;
     width: 46px;
@@ -34,6 +68,7 @@
 /* Readability */
 .hero-copy > p {
     font-size: 19px;
+    line-height: 1.85;
 }
 
 .trust {
@@ -44,13 +79,14 @@
     max-width: 720px;
     margin: 0 auto;
     font-size: 17px;
-    line-height: 1.8;
+    line-height: 1.85;
 }
 
 .problem-grid p,
 .feature-grid p,
 .impact-copy p {
     font-size: 14px;
+    line-height: 1.85;
 }
 
 .problem-grid h3 {
@@ -228,7 +264,7 @@
 
 .use-case span {
     color: var(--teal);
-    font: 700 10px 'DM Sans';
+    font: 700 10px 'Pretendard Variable';
     letter-spacing: 1.8px;
 }
 

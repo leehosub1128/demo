@@ -1,10 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@600;
-    700&family=Noto+Sans+KR:wght@400;
-    500;
-    600;
-    700;
-    800;
-    900&display=swap');
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
     
 
 .header-cta,.primary{
@@ -32,7 +26,10 @@
     margin:0;
     background:var(--cream);
     color:var(--ink);
-    font-family:'Noto Sans KR',sans-serif
+    font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    font-weight:400;
+    line-height:1.6;
+    word-break:keep-all
 }button,input,select{
     font:inherit
 }button{
@@ -66,7 +63,7 @@
     gap:10px;
     color:var(--ink)
 }.brand strong{
-    font:700 24px 'DM Sans';
+    font:700 24px 'Pretendard Variable';
     letter-spacing:-1px
 }.brand strong span{
     color:var(--teal)
@@ -238,7 +235,7 @@
     padding:7px 18px;
     display:flex;
     justify-content:space-between;
-    font:700 9px 'DM Sans';
+    font:700 9px 'Pretendard Variable';
     position:relative
 }.dynamic-island{
     width:77px;
@@ -636,7 +633,7 @@
     text-align:center;
     margin-bottom:48px
 }.section-intro>span,.impact-copy>span,.cta>span,.modal>span{
-    font:700 11px 'DM Sans';
+    font:700 11px 'Pretendard Variable';
     letter-spacing:2.5px;
     color:var(--teal)
 }.section-intro h2{
@@ -663,7 +660,7 @@
     padding:22px 25px 28px;
     position:relative
 }.problem-grid article>span{
-    font:800 11px 'DM Sans';
+    font:800 11px 'Pretendard Variable';
     color:#9bc9c5
 }.problem-grid h3{
     font-size:19px;
@@ -775,7 +772,7 @@
     background:#fbfdf9;
     color:var(--ink)
 }.feature-grid article>span,.feature-grid article>div>span{
-    font:700 9px 'DM Sans';
+    font:700 9px 'Pretendard Variable';
     letter-spacing:1.8px;
     color:#71d1cf
 }.feature-grid article.featured>span{
@@ -947,7 +944,7 @@
     flex:1;
     position:relative
 }.flow-steps article>b{
-    font:800 10px 'DM Sans';
+    font:800 10px 'Pretendard Variable';
     color:#91c4c1
 }.step-icon{
     width:72px;

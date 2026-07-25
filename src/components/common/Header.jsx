@@ -32,7 +32,7 @@ export default function Header({ onMove, onOpenPlan, isPlanPage = false }) {
             <button onClick={() => move('impact')}>도입 효과</button>
           </>
         )}
-        <button className={isPlanPage ? 'nav-current' : ''} onClick={onOpenPlan}>화면 구성도</button>
+        <button className={isPlanPage ? 'nav-current' : ''} onClick={onOpenPlan}>화면 구상도</button>
       </nav>
       <p className="header-message">매장 운영의 흐름을 바꾸다</p>
       <button className="menu-btn" onClick={() => setMenuOpen(!menuOpen)} aria-label="메뉴">
