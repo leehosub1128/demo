@@ -584,6 +584,34 @@ textarea {
     background: #86BDE2;
 }
 
+.dev-badge {
+    display: inline-flex;
+    gap: 9px;
+    flex: none;
+    align-items: center;
+    padding: 8px 16px;
+    border: 1px solid rgba(134, 189, 226, 0.38);
+    border-radius: 999px;
+    background: rgba(134, 189, 226, 0.13);
+    color: #cfe6f5;
+    font-size:20px;
+    font-weight: 700;
+}
+
+.dev-badge i {
+    width: 6px;
+    height: 6px;
+    flex: none;
+    border-radius: 50%;
+    background: #86BDE2;
+    animation: devPulse 2s ease-in-out infinite;
+}
+
+@keyframes devPulse {
+    0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(134, 189, 226, 0.55); }
+    50% { opacity: 0.5; box-shadow: 0 0 0 4px rgba(134, 189, 226, 0); }
+}
+
 /* Strong PPT palette application */
 .hero {
     background:
@@ -1155,4 +1183,19 @@ header nav button.nav-current::after {
         opacity: 1;
         transform: none;
     }
+}
+
+.dev-badge {
+    border-color: rgba(41, 79, 120, 0.3);
+    background: rgba(255, 255, 255, 0.62);
+    color: var(--deep);
+}
+
+.dev-badge i {
+    background: var(--ppt-blue);
+}
+
+@keyframes devPulse {
+    0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(74, 127, 188, 0.5); }
+    50% { opacity: 0.5; box-shadow: 0 0 0 4px rgba(74, 127, 188, 0); }
 }
