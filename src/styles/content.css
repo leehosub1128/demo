@@ -773,24 +773,16 @@ textarea {
 }
 
 .primary,
-.header-cta,
 .board-heading button,
-.attendance-card button,
-.impact-copy button,
-.modal form > button,
-.success button {
+.attendance-card button {
     border-color: var(--ppt-blue);
     background: var(--ppt-blue);
     color: #fff;
 }
 
 .primary:hover,
-.header-cta:hover,
 .board-heading button:hover,
-.attendance-card button:hover,
-.impact-copy button:hover,
-.modal form > button:hover,
-.success button:hover {
+.attendance-card button:hover {
     border-color: var(--ppt-teal);
     background: var(--ppt-teal);
 }
