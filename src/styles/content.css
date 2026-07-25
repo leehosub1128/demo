@@ -61,41 +61,41 @@ textarea {
 .header-message {
     margin: 0;
     color: var(--deep);
-    font-size: 13px;
+    font-size:24px;
     font-weight: 700;
 }
 
 /* Readability */
 .hero-copy > p {
-    font-size: 19px;
+    font-size:30px;
     line-height: 1.85;
 }
 
 .trust {
-    font-size: 13px;
+    font-size:24px;
 }
 
 .section-intro p {
     max-width: 720px;
     margin: 0 auto;
-    font-size: 17px;
+    font-size:28px;
     line-height: 1.85;
 }
 
 .problem-grid p,
 .feature-grid p,
 .impact-copy p {
-    font-size: 14px;
+    font-size:25px;
     line-height: 1.85;
 }
 
 .problem-grid h3 {
-    font-size: 21px;
+    font-size:32px;
 }
 
 .feature-grid article > p {
     max-width: 430px;
-    font-size: 14px;
+    font-size:25px;
 }
 
 .feature-grid article.featured > p {
@@ -150,13 +150,13 @@ textarea {
 
 .detail-feature-grid h3 {
     margin: 1px 0 9px;
-    font-size: 18px;
+    font-size:29px;
 }
 
 .detail-feature-grid p {
     margin: 0;
     color: var(--muted);
-    font-size: 12px;
+    font-size:23px;
     line-height: 1.75;
 }
 
@@ -174,7 +174,7 @@ textarea {
     gap: 7px;
     align-items: center;
     color: var(--deep);
-    font-size: 11px;
+    font-size:22px;
     font-weight: 650;
 }
 
@@ -296,13 +296,13 @@ textarea {
 
 .screen-preview-grid > article > h3 {
     margin: 0 0 7px;
-    font-size: 17px;
+    font-size:28px;
 }
 
 .screen-preview-grid > article > p {
     margin: 0;
     color: var(--muted);
-    font-size: 12px;
+    font-size:23px;
     line-height: 1.7;
 }
 
@@ -316,7 +316,7 @@ textarea {
     border-radius: 10px;
     background: var(--deep);
     color: #fff;
-    font-size: 14px;
+    font-size:25px;
     font-weight: 800;
 }
 
@@ -434,19 +434,19 @@ textarea {
     place-items: center;
     border-radius: 12px;
     background: #EEF6FB;
-    font-size: 24px;
+    font-size:35px;
 }
 
 .customer-grid h3 {
     margin: 20px 0 10px;
-    font-size: 20px;
+    font-size:31px;
 }
 
 .customer-grid p {
     min-height: 88px;
     margin: 0;
     color: var(--muted);
-    font-size: 13px;
+    font-size:24px;
     line-height: 1.75;
 }
 
@@ -462,7 +462,7 @@ textarea {
     border-radius: 12px;
     background: #EEF6FB;
     color: var(--deep);
-    font-size: 10px;
+    font-size:20px;
     font-weight: 700;
 }
 
@@ -480,26 +480,26 @@ textarea {
 
 .use-case > i {
     color: var(--teal);
-    font-size: 28px;
+    font-size:39px;
     font-style: normal;
 }
 
 .use-case span {
     color: var(--teal);
-    font: 700 10px 'Pretendard Variable';
+    font:700 20px 'Pretendard Variable';
     letter-spacing: 1.8px;
 }
 
 .use-case h3 {
     margin: 10px 0;
-    font-size: 18px;
+    font-size:29px;
     line-height: 1.6;
 }
 
 .use-case p {
     margin: 0;
     color: var(--muted);
-    font-size: 12px;
+    font-size:23px;
     line-height: 1.7;
 }
 
@@ -535,7 +535,7 @@ textarea {
 
 .flow-steps p {
     padding: 0 8px;
-    font-size: 12px;
+    font-size:23px;
 }
 
 /* Impact and closing */
@@ -548,32 +548,32 @@ textarea {
     border-radius: 8px;
     background: rgba(255, 255, 255, 0.65);
     color: var(--deep);
-    font-size: 12px;
+    font-size:23px;
     font-weight: 700;
 }
 
 .impact-metrics em {
-    font-size: 15px;
+    font-size:26px;
 }
 
 .impact-metrics p {
-    font-size: 11px;
+    font-size:22px;
     line-height: 1.5;
 }
 
 .cta p {
     max-width: 590px;
-    font-size: 15px;
+    font-size:26px;
     line-height: 1.9;
 }
 
 .closing-points {
     display: flex;
-    gap: 13px;
+    gap: 21px;
     align-items: center;
-    margin-top: 23px;
+    margin-top: 26px;
     color: #d3eeee;
-    font-size: 12px;
+    font-size:23px;
     font-weight: 700;
 }
 
@@ -1008,11 +1008,11 @@ header nav button.nav-current,
 
 @media (max-width: 680px) {
     .hero-copy > p {
-        font-size: 16px;
+        font-size:27px;
     }
 
     .section-intro p {
-        font-size: 15px;
+        font-size:26px;
     }
 
     .customer-grid {
@@ -1300,4 +1300,460 @@ footer p {
 @keyframes devPulse {
     0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(74, 127, 188, 0.5); }
     50% { opacity: 0.5; box-shadow: 0 0 0 4px rgba(74, 127, 188, 0); }
+}
+
+.site > header {
+    height: 92px;
+}
+
+.site > header.scrolled {
+    height: 80px;
+}
+
+header nav {
+    gap: 24px;
+}
+
+header nav button {
+    font-size: 19px;
+}
+
+.brand strong {
+    font-size: 30px;
+}
+
+.site section[id] {
+    scroll-margin-top: 100px;
+}
+
+@media (max-width: 1240px) {
+    .header-message {
+        display: none;
+    }
+}
+
+@media (max-width: 960px) {
+    header nav {
+        top: 84px;
+    }
+}
+
+.feature-grid article {
+    min-height: 420px;
+}
+
+.feature-grid article.featured > p {
+    width: 52%;
+    max-width: 52%;
+}
+
+@media (max-width: 680px) {
+    .hero h1 {
+        font-size: 46px;
+        letter-spacing: -2.5px;
+    }
+
+    .eyebrow {
+        padding: 9px 15px;
+        font-size: 16px;
+    }
+
+    .hero-copy > p {
+        font-size: 20px;
+    }
+
+    .trust {
+        font-size: 15px;
+    }
+
+    .hero-actions {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .hero-actions .primary {
+        padding: 15px 21px;
+        font-size: 19px;
+    }
+
+    .text-link {
+        font-size: 17px;
+    }
+
+    .section-intro h2,
+    .impact-copy h2 {
+        font-size: 32px;
+    }
+
+    .section-intro p {
+        font-size: 19px;
+    }
+
+    .cta h2 {
+        font-size: 34px;
+    }
+
+    .brand strong {
+        font-size: 26px;
+    }
+
+    .plan-hero h1 {
+        font-size: 36px;
+    }
+
+    .plan-intro h2 {
+        font-size: 30px;
+    }
+
+    .feature-grid article {
+        min-height: 0;
+    }
+
+    .feature-grid article.featured > p {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+.hero {
+    grid-template-columns: 1.25fr 0.75fr;
+}
+
+.hero-copy {
+    max-width: 790px;
+}
+
+.hero h1 {
+    font-size: clamp(71px, 6.9vw, 103px);
+}
+
+.section-intro h2,
+.impact-copy h2 {
+    font-size: 61px;
+}
+
+.cta h2 {
+    font-size: 64px;
+}
+
+.problem-grid h3 {
+    font-size: 38px;
+}
+
+.feature-grid h3 {
+    font-size: 42px;
+}
+
+.detail-feature-grid h3 {
+    font-size: 35px;
+}
+
+.screen-preview-grid > article > h3 {
+    font-size: 34px;
+}
+
+.customer-grid h3 {
+    font-size: 37px;
+}
+
+.use-case h3 {
+    font-size: 35px;
+}
+
+.flow-steps h3 {
+    font-size: 32px;
+}
+
+.plan-hero h1 {
+    font-size: 78px;
+}
+
+.plan-intro h2 {
+    font-size: 59px;
+}
+
+.plan-card-head h3 {
+    font-size: 34px;
+}
+
+.plan-card-head {
+    min-height: 104px;
+}
+
+@media (max-width: 960px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 680px) {
+    .hero h1 {
+        font-size: 50px;
+        letter-spacing: -3px;
+    }
+
+    .section-intro h2,
+    .impact-copy h2 {
+        font-size: 38px;
+    }
+
+    .cta h2 {
+        font-size: 41px;
+    }
+
+    .plan-hero h1 {
+        font-size: 43px;
+    }
+
+    .plan-intro h2 {
+        font-size: 36px;
+    }
+}
+
+@media (min-width: 961px) {
+    .note-one {
+        left: -58px;
+    }
+}
+
+.hero {
+    padding-top: 196px;
+}
+
+@media (max-width: 960px) {
+    .hero {
+        padding-top: 168px;
+    }
+}
+
+.section-intro h2,
+.impact-copy h2 {
+    font-size: 73px;
+}
+
+.cta h2 {
+    font-size: 77px;
+}
+
+.problem-grid h3 {
+    font-size: 46px;
+}
+
+.feature-grid h3 {
+    font-size: 50px;
+}
+
+.detail-feature-grid h3 {
+    font-size: 42px;
+}
+
+.screen-preview-grid > article > h3 {
+    font-size: 41px;
+}
+
+.customer-grid h3 {
+    font-size: 44px;
+}
+
+.use-case h3 {
+    font-size: 42px;
+}
+
+.flow-steps h3 {
+    font-size: 38px;
+}
+
+.plan-hero h1 {
+    font-size: 94px;
+}
+
+.plan-intro h2 {
+    font-size: 71px;
+}
+
+.plan-card-head h3 {
+    font-size: 41px;
+}
+
+.plan-card-head {
+    min-height: 122px;
+}
+
+@media (max-width: 680px) {
+    .section-intro h2,
+    .impact-copy h2 {
+        font-size: 46px;
+    }
+
+    .cta h2 {
+        font-size: 49px;
+    }
+
+    .plan-hero h1 {
+        font-size: 52px;
+    }
+
+    .plan-intro h2 {
+        font-size: 43px;
+    }
+}
+
+.problem-grid h3,
+.customer-grid h3,
+.detail-feature-grid h3,
+.screen-preview-grid > article > h3,
+.flow-steps h3,
+.plan-card-head h3 {
+    min-height: 3.2em;
+}
+
+@media (max-width: 680px) {
+    .problem-grid h3,
+    .customer-grid h3,
+    .detail-feature-grid h3 {
+        min-height: 0;
+    }
+}
+
+.problem-grid article {
+    padding: 34px 38px 42px;
+}
+
+.feature-grid article {
+    padding: 44px;
+}
+
+.detail-feature-grid article {
+    padding: 40px 36px;
+}
+
+.screen-preview-grid > article {
+    padding: 32px 26px 30px;
+}
+
+.customer-grid article {
+    padding: 42px 36px;
+}
+
+.impact-metrics article {
+    padding: 30px;
+}
+
+.use-case {
+    padding: 52px 60px;
+}
+
+.screen-plan-grid > article {
+    padding: 36px;
+}
+
+.feature-ui {
+    right: 38px;
+    bottom: 36px;
+}
+
+.staff-roster {
+    right: 38px;
+    bottom: 36px;
+}
+
+.avatars {
+    left: 44px;
+    bottom: 44px;
+}
+
+.bars {
+    right: 48px;
+    bottom: 54px;
+}
+
+.chart-label {
+    right: 48px;
+    bottom: 30px;
+}
+
+@media (max-width: 680px) {
+    .screen-preview-grid > article {
+        padding: 24px 14px;
+    }
+
+    .use-case {
+        padding: 38px 30px;
+    }
+}
+
+.problem-grid h3,
+.customer-grid h3,
+.detail-feature-grid h3,
+.screen-preview-grid > article > h3,
+.flow-steps h3,
+.plan-card-head h3 {
+    min-height: 1.6em;
+}
+
+.problem-grid h3 {
+    font-size: 38px;
+}
+
+.problem-grid p {
+    font-size: 21px;
+}
+
+.detail-feature-grid h3 {
+    font-size: 30px;
+}
+
+.detail-feature-grid p {
+    font-size: 19px;
+}
+
+.detail-feature-grid li {
+    font-size: 17px;
+}
+
+.screen-preview-grid > article {
+    padding: 28px 20px 26px;
+}
+
+.screen-preview-grid > article > h3 {
+    font-size: 30px;
+}
+
+.screen-preview-grid > article > p {
+    font-size: 18px;
+}
+
+.customer-grid article {
+    min-height: 0;
+    padding: 36px 28px;
+}
+
+.customer-grid h3 {
+    margin: 22px 0 12px;
+    font-size: 29px;
+}
+
+.customer-grid p {
+    min-height: 0;
+    font-size: 19px;
+}
+
+.customer-grid small {
+    font-size: 15px;
+}
+
+.flow-steps h3 {
+    font-size: 32px;
+}
+
+.flow-steps p {
+    font-size: 18px;
+}
+
+.flow-step-wrap {
+    align-items: stretch;
+}
+
+.flow-step-wrap > i {
+    align-self: center;
 }

@@ -67,7 +67,7 @@
     gap:10px;
     color:var(--ink)
 }.brand strong{
-    font:700 24px 'Pretendard Variable';
+    font:700 35px 'Pretendard Variable';
     letter-spacing:-1px
 }.brand strong span{
     color:var(--teal)
@@ -78,7 +78,7 @@
     border:0;
     background:none;
     color:#38535a;
-    font-size:13px;
+    font-size:24px;
     font-weight:600
 }header nav button:hover{
     color:var(--teal)
@@ -92,7 +92,7 @@
     padding:13px 19px;
     border-radius:8px;
     font-weight:700;
-    font-size:13px;
+    font-size:24px;
     box-shadow:0 7px 20px #294F7830;
     transition:.2s
 }.primary:hover{
@@ -133,13 +133,13 @@
     border-radius:20px;
     background:#FAF9F5;
     color:var(--deep);
-    font-size:12px;
+    font-size:23px;
     font-weight:700
 }.eyebrow span{
-    font-size:9px;
+    font-size:18px;
     color:var(--mint)
 }.hero h1{
-    font-size:clamp(48px,5vw,75px);
+    font-size:clamp(59px,5.75vw,86px);
     letter-spacing:-5px;
     line-height:1.12;
     margin:25px 0 22px;
@@ -157,7 +157,7 @@
     height:8px;
     background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='10'%3E%3Cpath d='M2 7 Q 100 2, 298 6' fill='none' stroke='%2369c7c8' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat
 }.hero-copy>p{
-    font-size:18px;
+    font-size:29px;
     line-height:1.8;
     color:var(--muted);
     margin:0 0 32px
@@ -166,7 +166,7 @@
     align-items:center;
     gap:24px
 }.hero-actions .primary{
-    font-size:15px;
+    font-size:26px;
     padding:16px 23px
 }.text-link{
     border:0;
@@ -180,7 +180,7 @@
     display:flex;
     gap:19px;
     margin-top:24px;
-    font-size:11px;
+    font-size:22px;
     color:#6d8387
 }.trust span{
     display:flex;
@@ -617,17 +617,17 @@
     text-align:center;
     margin-bottom:48px
 }.section-intro>span,.impact-copy>span,.cta>span,.modal>span{
-    font:700 11px 'Pretendard Variable';
+    font:700 22px 'Pretendard Variable';
     letter-spacing:2.5px;
     color:var(--teal)
 }.section-intro h2{
-    font-size:40px;
+    font-size:51px;
     line-height:1.35;
     letter-spacing:-2.5px;
     margin:12px 0
 }.section-intro p{
     color:var(--muted);
-    font-size:15px
+    font-size:26px
 }.problem{
     padding:110px max(8vw,70px);
     background:var(--surface)
@@ -644,13 +644,13 @@
     padding:22px 25px 28px;
     position:relative
 }.problem-grid article>span{
-    font:800 11px 'Pretendard Variable';
+    font:800 22px 'Pretendard Variable';
     color:#D9EEF9
 }.problem-grid h3{
-    font-size:19px;
+    font-size:30px;
     margin:18px 0 7px
 }.problem-grid p{
-    font-size:13px;
+    font-size:24px;
     color:var(--muted);
     line-height:1.75;
     margin:0
@@ -723,7 +723,7 @@
     justify-content:center;
     gap:18px
 }.problem-answer p{
-    font-size:14px;
+    font-size:25px;
     color:var(--muted);
     line-height:1.7;
     margin:0
@@ -756,7 +756,7 @@
     background:#FBFDFF;
     color:var(--ink)
 }.feature-grid article>span,.feature-grid article>div>span{
-    font:700 9px 'Pretendard Variable';
+    font:700 18px 'Pretendard Variable';
     letter-spacing:1.8px;
     color:#D9EEF9
 }.feature-grid article.featured>span{
@@ -780,11 +780,11 @@
     background:#fff2da;
     color:#4A7FBC
 }.feature-grid h3{
-    font-size:24px;
+    font-size:35px;
     line-height:1.45;
     margin:8px 0
 }.feature-grid p{
-    font-size:12px;
+    font-size:23px;
     line-height:1.8;
     color:#a9bec0;
     max-width:390px
@@ -928,7 +928,7 @@
     flex:1;
     position:relative
 }.flow-steps article>b{
-    font:800 10px 'Pretendard Variable';
+    font:800 20px 'Pretendard Variable';
     color:#D9EEF9
 }.step-icon{
     width:72px;
@@ -942,10 +942,10 @@
     border:1px solid var(--line);
     box-shadow:0 8px 24px #1d555713
 }.flow-steps h3{
-    font-size:16px;
+    font-size:27px;
     margin:12px 0 7px
 }.flow-steps p{
-    font-size:11px;
+    font-size:22px;
     color:var(--muted);
     line-height:1.7
 }
@@ -957,12 +957,12 @@
     gap:100px;
     align-items:center
 }.impact-copy h2{
-    font-size:40px;
+    font-size:51px;
     line-height:1.35;
     letter-spacing:-2.5px;
     margin:12px 0
 }.impact-copy p{
-    font-size:13px;
+    font-size:24px;
     line-height:1.8;
     color:var(--muted)
 }.impact-metrics{
@@ -987,10 +987,10 @@
     place-items:center
 }.impact-metrics em{
     font-style:normal;
-    font-size:13px;
+    font-size:24px;
     font-weight:800
 }.impact-metrics p{
-    font-size:9px;
+    font-size:18px;
     color:var(--muted);
     margin:4px 0
 }
@@ -1010,12 +1010,12 @@
 }.cta>span{
     color:#D9EEF9
 }.cta h2{
-    font-size:42px;
+    font-size:53px;
     line-height:1.35;
     letter-spacing:-2.5px;
     margin:11px
 }.cta p{
-    font-size:13px;
+    font-size:24px;
     color:#D9EEF9
 }.cta-orb{
     position:absolute!important;
@@ -1042,7 +1042,7 @@
 }footer .brand strong{
     color:white
 }footer p{
-    font-size:10px;
+    font-size:20px;
     flex:1;
     border-left:1px solid #345158;
     padding-left:28px
@@ -1095,10 +1095,10 @@
     padding-left:20px;
     padding-right:20px
 }.hero h1{
-    font-size:43px;
+    font-size:54px;
     letter-spacing:-3px
 }.hero-copy>p{
-    font-size:15px
+    font-size:26px
 }.trust{
     flex-wrap:wrap
 }.phone-wrap{
@@ -1137,7 +1137,7 @@
 }.cta{
     padding:70px 20px
 }.cta h2{
-    font-size:35px
+    font-size:46px
 }footer{
     height:auto;
     flex-wrap:wrap;
@@ -1147,7 +1147,7 @@
     padding:0;
     margin:0
 }.section-intro h2,.impact-copy h2{
-    font-size:33px
+    font-size:44px
 }.section-intro br{
     display:none
 }
