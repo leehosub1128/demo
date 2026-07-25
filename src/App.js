@@ -1,11 +1,15 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Header from './components/common/Header';
 import Footer from './components/common/Footer';
 import Icon from './components/common/Icon';
 import { BrandMark } from './components/common/Brand';
 import PhoneDemo from './components/demo/PhoneDemo';
 import ScreenPlanPage from './pages/ScreenPlanPage';
+import useScrollReveal from './hooks/useScrollReveal';
+import useActiveSection from './hooks/useActiveSection';
 import './App.css';
+
+const navSectionIds = ['problem', 'features', 'customers', 'flow', 'impact'];
 
 const problemItems = [
   {
@@ -397,6 +401,10 @@ function ClosingSection() {
 
 function App() {
   const [showPlanPage, setShowPlanPage] = useState(window.location.hash === '#screens');
+  const openedFromLanding = useRef(false);
+
+  const activeSection = useActiveSection(navSectionIds, !showPlanPage);
+  useScrollReveal('landing', !showPlanPage);
 
   useEffect(() => {
     const handleHashChange = () => setShowPlanPage(window.location.hash === '#screens');
@@ -409,15 +417,21 @@ function App() {
   };
 
   const openPlanPage = () => {
+    openedFromLanding.current = !showPlanPage;
     window.location.hash = 'screens';
     setShowPlanPage(true);
-    window.scrollTo({ top: 0 });
+    window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
   const closePlanPage = () => {
+    if (openedFromLanding.current) {
+      openedFromLanding.current = false;
+      window.history.back();
+      return;
+    }
     window.history.replaceState(null, '', window.location.pathname);
     setShowPlanPage(false);
-    window.scrollTo({ top: 0 });
+    window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
   if (showPlanPage) {
@@ -426,7 +440,7 @@ function App() {
 
   return (
     <div className="site">
-      <Header onMove={moveToSection} onOpenPlan={openPlanPage}/>
+      <Header onMove={moveToSection} onOpenPlan={openPlanPage} activeSection={activeSection}/>
       <main>
         <HeroSection onMove={moveToSection}/>
         <ProblemSection/>

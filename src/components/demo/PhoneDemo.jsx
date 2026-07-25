@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Icon from '../common/Icon';
 
 const issues = [
@@ -7,12 +7,21 @@ const issues = [
   { title: '오픈 체크리스트 완료', meta: '위생 · 오늘 08:41', status: '완료', tone: 'teal' },
 ];
 
+const toneMark = { orange: '!', blue: '⌁', teal: '✓' };
+
 function IssueMini({ item, action }) {
   return (
     <div className="issue-mini">
-      <span className={`issue-icon ${item.tone}`}>{item.tone === 'orange' ? '!' : item.tone === 'blue' ? '⌁' : '✓'}</span>
+      <span className={`issue-icon ${item.tone}`}>{toneMark[item.tone]}</span>
       <div><b>{item.title}</b><small>{item.meta}</small></div>
-      <button className={`status ${item.tone}`} onClick={action}>{item.status}</button>
+      {action ? (
+        <button className={`status ${item.tone} actionable`} onClick={action}
+          aria-label={`${item.title} 처리 완료로 변경`}>
+          {item.status}
+        </button>
+      ) : (
+        <em className={`status ${item.tone}`}>{item.status}</em>
+      )}
     </div>
   );
 }
@@ -20,7 +29,19 @@ function IssueMini({ item, action }) {
 export default function PhoneDemo() {
   const [tab, setTab] = useState('홈');
   const [done, setDone] = useState(false);
+  const [toast, setToast] = useState(false);
   const tabs = ['홈', '이슈', '공지', '근태'];
+
+  useEffect(() => {
+    if (!toast) return undefined;
+    const timer = setTimeout(() => setToast(false), 2600);
+    return () => clearTimeout(timer);
+  }, [toast]);
+
+  const completeIssue = () => {
+    setDone(true);
+    setToast(true);
+  };
 
   return (
     <div className="phone-wrap">
@@ -33,7 +54,7 @@ export default function PhoneDemo() {
         </div>
 
         {tab === '홈' && (
-          <div className="app-screen">
+          <div className="app-screen" key="home">
             <div className="app-hero">
               <span>7월 25일 토요일</span><h3>좋은 아침이에요, 사장님!</h3>
               <p>매장은 지금 순조롭게 운영 중이에요.</p>
@@ -50,20 +71,21 @@ export default function PhoneDemo() {
         )}
 
         {tab === '이슈' && (
-          <div className="app-screen">
+          <div className="app-screen" key="issues">
             <div className="board-heading"><div><small>ISSUE BOARD</small><h3>이슈 보드</h3><p>현장의 문제를 한눈에 확인하세요.</p></div><button>＋</button></div>
             <div className="summary-chips"><span>전체 <b>3</b></span><span>진행 <b>{done ? 1 : 2}</b></span><span>완료 <b>{done ? 2 : 1}</b></span></div>
             {issues.map((item, index) => (
               <IssueMini key={item.title}
                 item={index === 1 && done ? {...item, status: '완료', tone: 'teal'} : item}
-                action={index === 1 && !done ? () => setDone(true) : null}/>
+                action={index === 1 && !done ? completeIssue : null}/>
             ))}
-            {done && <div className="toast"><Icon name="check" size={16}/> 처리 완료로 변경했어요</div>}
+            {!done && <p className="demo-hint"><Icon name="bolt" size={12}/> ‘처리 중’ 배지를 눌러 완료해 보세요</p>}
+            {toast && <div className="toast"><Icon name="check" size={16}/> 처리 완료로 변경했어요</div>}
           </div>
         )}
 
         {tab === '공지' && (
-          <div className="app-screen">
+          <div className="app-screen" key="notice">
             <div className="board-heading"><div><small>NOTICE</small><h3>매장 공지</h3><p>중요한 전달사항을 놓치지 않게.</p></div><button>＋</button></div>
             <div className="notice-card pinned"><span>고정 공지</span><h4>주말 오픈 근무 안내</h4><p>오픈 전 테라스와 원두 재고를 확인해 주세요.</p><small>3명 모두 읽음 · 1시간 전</small></div>
             <div className="notice-card"><h4>신메뉴 레시피 업데이트</h4><p>복숭아 아이스티 레시피가 변경되었습니다.</p><small>2/3명 읽음 · 어제</small></div>
@@ -71,7 +93,7 @@ export default function PhoneDemo() {
         )}
 
         {tab === '근태' && (
-          <div className="app-screen">
+          <div className="app-screen" key="attendance">
             <div className="board-heading"><div><small>ATTENDANCE</small><h3>오늘의 근무</h3><p>간단한 터치로 출퇴근을 기록해요.</p></div></div>
             <div className="attendance-card"><div className="clock-face"><Icon name="clock" size={30}/></div><small>현재 시간</small><h3>09:41</h3><button>출근 기록하기</button></div>
             <div className="shift"><span className="avatar">김</span><div><b>김하늘</b><small>09:00 - 15:00</small></div><em>근무 중</em></div>

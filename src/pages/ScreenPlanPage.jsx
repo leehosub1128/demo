@@ -1,6 +1,7 @@
 import Header from '../components/common/Header';
 import Footer from '../components/common/Footer';
 import Icon from '../components/common/Icon';
+import useScrollReveal from '../hooks/useScrollReveal';
 import './ScreenPlanPage.css';
 
 const screens = [
@@ -152,6 +153,8 @@ function StaffRow({ name, time, active }) {
 }
 
 export default function ScreenPlanPage({ onBack }) {
+  useScrollReveal('plan');
+
   const moveTo = (id) => {
     if (id === 'top') onBack();
     else document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
