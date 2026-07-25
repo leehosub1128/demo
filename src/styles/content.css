@@ -1221,6 +1221,72 @@ header nav button.nav-current::after {
     }
 }
 
+.hero {
+    background:
+        linear-gradient(180deg, transparent 58%, #fff 100%),
+        radial-gradient(circle at 82% 28%, rgba(134, 189, 226, 0.28) 0 24%, transparent 46%),
+        linear-gradient(115deg, #fff 0 52%, #E8F3FA 62%, var(--ppt-sky) 72%);
+}
+
+.problem {
+    background: #fff;
+}
+
+.features {
+    background: var(--ppt-blue);
+}
+
+.detail-features {
+    background: linear-gradient(180deg, #F2F8FC 0, #F2F8FC 76%, #E9F4FB 100%);
+}
+
+.screen-preview {
+    background: linear-gradient(180deg, #E9F4FB 0, var(--ppt-sky) 20%, var(--ppt-sky) 78%, #EFF7FC 100%);
+}
+
+.customers {
+    background: linear-gradient(180deg, #EFF7FC 0, #fff 22%, #fff 84%, #F7FBFD 100%);
+}
+
+.flow {
+    background: linear-gradient(180deg, #F7FBFD 0, #F2F8FC 18%, #F2F8FC 80%, #EDF5FC 100%);
+}
+
+.impact {
+    background: linear-gradient(180deg, #EDF5FC 0, #E4F2FB 20%, #E4F2FB 100%);
+}
+
+.cta {
+    padding: 104px 24px;
+    background: var(--ppt-blue);
+}
+
+footer {
+    height: auto;
+    padding: 38px max(7vw, 70px);
+    background: linear-gradient(180deg, #BCDAEF 0, var(--ppt-sky) 100%);
+    color: var(--deep);
+}
+
+@media (max-width: 680px) {
+    .cta {
+        padding: 78px 20px;
+    }
+
+    footer {
+        padding: 30px 24px;
+    }
+}
+
+footer .brand strong {
+    color: var(--ink);
+}
+
+footer p {
+    border-left-color: rgba(41, 79, 120, 0.25);
+    color: var(--deep);
+}
+
 .dev-badge {
     border-color: rgba(41, 79, 120, 0.3);
     background: rgba(255, 255, 255, 0.62);
