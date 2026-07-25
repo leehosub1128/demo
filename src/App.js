@@ -62,6 +62,52 @@ const flowItems = [
   ['04', 'chart', '데이터로 개선', '반복 문제와 발생 패턴을 찾아 매장 운영 방식을 개선합니다.'],
 ];
 
+const screenPreviewItems = [
+  { number: '01', icon: 'bolt', title: '시작 화면', description: 'StoreFlow의 핵심 가치를 간결하게 전달합니다.' },
+  { number: '04', icon: 'store', title: '매장 대시보드', description: '오늘의 이슈와 공지를 한눈에 확인합니다.' },
+  { number: '06', icon: 'camera', title: '이슈 등록', description: '사진과 짧은 메모로 현장 문제를 기록합니다.' },
+  { number: '11', icon: 'chart', title: '운영 리포트', description: '쌓인 기록으로 반복되는 문제를 파악합니다.' },
+];
+
+const detailFeatureItems = [
+  {
+    icon: 'bolt',
+    title: '현장 이슈 관리',
+    description: '사진과 메모로 문제를 등록하고 담당자와 처리 상태를 지정합니다.',
+    details: ['유형·우선순위 설정', '담당자 지정', '처리 이력 저장'],
+  },
+  {
+    icon: 'bell',
+    title: '공지 및 읽음 확인',
+    description: '모든 직원에게 필요한 내용을 전달하고 확인 여부까지 관리합니다.',
+    details: ['중요 공지 고정', '직원별 읽음 확인', '전달 누락 방지'],
+  },
+  {
+    icon: 'clock',
+    title: '근태 및 교대 관리',
+    description: '직원별 근무 일정과 출퇴근 기록을 한 화면에서 확인합니다.',
+    details: ['출퇴근 기록', '근무 시간 확인', '다음 근무자 인계'],
+  },
+  {
+    icon: 'store',
+    title: '매장과 직원 관리',
+    description: '매장 정보와 소속 직원을 관리하고 참여 코드로 간편하게 연결합니다.',
+    details: ['매장 정보 관리', '직원 참여 코드', '권한·소속 확인'],
+  },
+  {
+    icon: 'users',
+    title: '실시간 협업',
+    description: '사장님과 직원이 동일한 현황을 보며 업무 진행 상황을 공유합니다.',
+    details: ['상태 실시간 공유', '담당 업무 확인', '반복 질문 감소'],
+  },
+  {
+    icon: 'chart',
+    title: '운영 데이터 분석',
+    description: '축적된 기록을 바탕으로 자주 발생하는 문제와 추이를 파악합니다.',
+    details: ['유형별 발생 통계', '기간별 추이', '반복 문제 발견'],
+  },
+];
+
 function SectionHeading({ label, title, description, light = false }) {
   return (
     <div className={`section-intro ${light ? 'light' : ''}`}>
@@ -251,6 +297,67 @@ function FlowSection() {
   );
 }
 
+function ScreenPreviewSection({ onOpenPlan }) {
+  return (
+    <section className="screen-preview" id="screen-preview">
+      <SectionHeading
+        label="UI BLUEPRINT"
+        title={<>실제 사용 흐름을 담은<br/>StoreFlow 화면 구상도</>}
+        description="핵심 화면 4개를 먼저 살펴보고, 전체 12개 화면에서 서비스의 구체적인 사용 흐름을 확인해 보세요."
+      />
+      <div className="screen-preview-grid">
+        {screenPreviewItems.map((item) => (
+          <article key={item.number}>
+            <div className="preview-phone">
+              <div className="preview-status"><span>9:41</span><i/><span>•••</span></div>
+              <div className="preview-screen">
+                <span className="preview-number">{item.number}</span>
+                <div className="preview-icon"><Icon name={item.icon} size={22}/></div>
+                <b>{item.title}</b>
+                <p>{item.description}</p>
+                <div className="preview-lines"><i/><i/><i/></div>
+              </div>
+            </div>
+            <h3>{item.title}</h3>
+            <p>{item.description}</p>
+          </article>
+        ))}
+      </div>
+      <button className="screen-preview-link" onClick={onOpenPlan}>
+        전체 12개 화면 구상도 보기 <Icon name="arrow" size={18}/>
+      </button>
+    </section>
+  );
+}
+
+function DetailFeaturesSection() {
+  return (
+    <section className="detail-features" id="detail-features">
+      <SectionHeading
+        label="DETAILED FEATURES"
+        title={<>매장 운영에 필요한 기능을<br/>더 구체적으로 살펴보세요.</>}
+        description="현장에서 자주 발생하는 업무를 여섯 가지 영역으로 정리해 StoreFlow 하나에서 자연스럽게 이어지도록 구성했습니다."
+      />
+      <div className="detail-feature-grid">
+        {detailFeatureItems.map((item) => (
+          <article key={item.title}>
+            <div className="detail-feature-icon"><Icon name={item.icon} size={22}/></div>
+            <div className="detail-feature-copy">
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+              <ul>
+                {item.details.map((detail) => (
+                  <li key={detail}><Icon name="check" size={14}/>{detail}</li>
+                ))}
+              </ul>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function ImpactSection() {
   return (
     <section className="impact" id="impact">
@@ -324,6 +431,8 @@ function App() {
         <HeroSection onMove={moveToSection}/>
         <ProblemSection/>
         <FeaturesSection/>
+        <DetailFeaturesSection/>
+        <ScreenPreviewSection onOpenPlan={openPlanPage}/>
         <CustomersSection/>
         <FlowSection/>
         <ImpactSection/>
