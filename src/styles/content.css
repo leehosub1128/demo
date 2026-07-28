@@ -1,5 +1,4 @@
-﻿/* Header */
-button,
+﻿button,
 input,
 select,
 textarea {
@@ -65,7 +64,6 @@ textarea {
     font-weight: 700;
 }
 
-/* Readability */
 .hero-copy > p {
     font-size:30px;
     line-height: 1.85;
@@ -103,7 +101,6 @@ textarea {
     max-width: 43%;
 }
 
-/* Detailed features */
 .detail-features {
     padding: 110px max(8vw, 70px);
     background: #faf9f5;
@@ -183,7 +180,6 @@ textarea {
     color: var(--teal);
 }
 
-/* Screen blueprint preview */
 .screen-preview {
     padding: 110px max(8vw, 70px);
     text-align: center;
@@ -325,7 +321,6 @@ textarea {
     background: var(--teal);
 }
 
-/* Additional light feature card */
 .staff-roster {
     position: absolute;
     right: 28px;
@@ -399,7 +394,6 @@ textarea {
     color: var(--blue);
 }
 
-/* Target customers */
 .customers {
     padding: 110px max(8vw, 70px);
     background: var(--surface);
@@ -503,7 +497,6 @@ textarea {
     line-height: 1.7;
 }
 
-/* Four-step flow */
 .flow-steps {
     align-items: stretch;
 }
@@ -538,7 +531,6 @@ textarea {
     font-size:23px;
 }
 
-/* Impact and closing */
 .impact-note {
     display: inline-flex;
     gap: 8px;
@@ -612,7 +604,6 @@ textarea {
     50% { opacity: 0.5; box-shadow: 0 0 0 4px rgba(134, 189, 226, 0); }
 }
 
-/* Strong PPT palette application */
 .hero {
     background:
         radial-gradient(circle at 82% 28%, rgba(134, 189, 226, 0.28) 0 24%, transparent 46%),
@@ -831,7 +822,6 @@ textarea {
     background: var(--ppt-blue);
 }
 
-/* PPT palette for controls and micro UI */
 .site button {
     transition: color .2s, background-color .2s, border-color .2s, transform .2s;
 }
