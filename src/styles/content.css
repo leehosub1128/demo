@@ -1946,3 +1946,43 @@ center / contain no-repeat;
         width: 36px;
     }
 }
+
+.problem,
+.features,
+.flow,
+.detail-features,
+.screen-preview,
+.customers,
+.impact,
+.cta {
+    padding-top: 150px;
+    padding-bottom: 150px;
+}
+
+@media (max-width: 960px) {
+    .problem,
+    .features,
+    .flow,
+    .detail-features,
+    .screen-preview,
+    .customers,
+    .impact,
+    .cta {
+        padding-top: 110px;
+        padding-bottom: 110px;
+    }
+}
+
+@media (max-width: 680px) {
+    .problem,
+    .features,
+    .flow,
+    .detail-features,
+    .screen-preview,
+    .customers,
+    .impact,
+    .cta {
+        padding-top: 92px;
+        padding-bottom: 92px;
+    }
+}
