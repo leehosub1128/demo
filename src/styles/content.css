@@ -1858,7 +1858,7 @@ header nav button {
 .flow-step-wrap > i {
     position: absolute;
     z-index: 2;
-    top: 75px;
+    top: 105px;
     right: -36px;
     width: 72px;
     height: 16px;
@@ -1908,4 +1908,8 @@ center / contain no-repeat;
     .impact-metrics {
         gap: 14px;
     }
+}
+
+.flow-steps article {
+    padding: 30px 26px 34px;
 }
