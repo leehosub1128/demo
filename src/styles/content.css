@@ -1784,3 +1784,24 @@ header nav button {
 .flow-step-wrap > i {
     align-self: center;
 }
+
+.wide-ui b {
+    font-size: 14px;
+}
+
+.wide-ui small {
+    font-size: 11px;
+    line-height: 1.35;
+    text-align: center;
+}
+
+@media (max-width: 680px) {
+    .flow-steps {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .flow-steps h3 {
+        min-height: 0;
+    }
+}
