@@ -1697,6 +1697,16 @@ header nav button {
     .use-case {
         padding: 38px 30px;
     }
+
+    .bars,
+    .chart-label {
+        position: static;
+        margin-top: 18px;
+    }
+
+    .chart-label {
+        display: block;
+    }
 }
 
 .problem-grid h3,
