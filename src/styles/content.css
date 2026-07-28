@@ -667,6 +667,7 @@ textarea {
 }
 
 .problem-answer {
+    max-width: 1120px;
     padding: 30px 34px 34px;
     border: 1px solid var(--ppt-sky);
     border-radius: 14px;
