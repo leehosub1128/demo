@@ -1863,7 +1863,7 @@ header nav button {
     width: 72px;
     height: 16px;
     border: 0;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='16'%3E%3Cpath d='M1 8 H52' stroke='%234A7FBC' stroke-width='2.4' stroke-dasharray='7 5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M55 1.5 L68 8 L55 14.5 Z' fill='%234A7FBC'/%3E%3C/svg%3E")
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='16'%3E%3Cpath d='M1.5 8 H19' stroke='%234A7FBC' stroke-width='3.2' stroke-dasharray='5 4.5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M21.5 1 L35 8 L21.5 15 Z' fill='%234A7FBC'/%3E%3C/svg%3E")
 center / contain no-repeat;
 }
 
@@ -1915,7 +1915,7 @@ center / contain no-repeat;
 }
 
 .flow-steps {
-    max-width: 1120px;
+    max-width: 1160px;
 }
 
 .flow-steps article {
@@ -1924,11 +1924,11 @@ center / contain no-repeat;
 
 @media (min-width: 961px) {
     .flow-steps {
-        gap: 40px;
+        gap: 56px;
     }
 
     .flow-step-wrap > i {
-        right: -44px;
-        width: 48px;
+        right: -46px;
+        width: 36px;
     }
 }
