@@ -1,10 +1,12 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "StoreFlow",
+  "name": "StoreFlow | 매장 운영의 흐름을 바꾸다",
+  "description": "작은 매장을 위한 통합 운영 관리 솔루션, StoreFlow",
+  "lang": "ko",
   "icons": [
     {
       "src": "favicon.ico",
-      "sizes": "64x64 32x32 24x24 16x16",
+      "sizes": "64x64 48x48 32x32 16x16",
       "type": "image/x-icon"
     },
     {
@@ -20,6 +22,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#F7FAFC",
+  "background_color": "#F7FAFC"
 }
