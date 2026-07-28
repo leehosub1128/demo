@@ -1911,7 +1911,20 @@ center / contain no-repeat;
 }
 
 .flow-steps article {
-    padding: 30px 26px 34px;
+    padding: 22px 18px 24px;
+}
+
+.step-icon {
+    margin: 8px auto 10px;
+}
+
+.flow-steps h3 {
+    margin: 6px 0 5px;
+}
+
+.flow-steps p {
+    margin: 10px 0 0;
+    line-height: 1.55;
 }
 
 .flow-steps {
@@ -1928,6 +1941,7 @@ center / contain no-repeat;
     }
 
     .flow-step-wrap > i {
+        top: 93px;
         right: -46px;
         width: 36px;
     }
