@@ -157,7 +157,7 @@ function ProblemSection() {
       <SectionHeading
         label="WHY STOREFLOW"
         title={<>매장 운영, 아직도<br/>대화방과 기억에 의존하나요?</>}
-        description="사소해 보이는 전달 누락과 반복 확인이 쌓이면 매장의 시간과 매출 손실로 이어집니다."
+        description={<>사소해 보이는 전달 누락과 반복 확인이 쌓이면<br/>매장의 시간과 매출 손실로 이어집니다.</>}
       />
       <div className="problem-grid">
         {problemItems.map((item) => (
