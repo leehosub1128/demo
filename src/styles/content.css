@@ -1838,3 +1838,14 @@ header nav button {
         min-height: 0;
     }
 }
+
+.feature-grid article.staff-feature > p {
+    width: 100%;
+    max-width: 100%;
+}
+
+.staff-feature .staff-roster {
+    position: static;
+    width: 100%;
+    margin-top: 22px;
+}
