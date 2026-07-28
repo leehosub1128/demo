@@ -157,7 +157,7 @@ function ProblemSection() {
       <SectionHeading
         label="WHY STOREFLOW"
         title={<>매장 운영, 아직도<br/>대화방과 기억에 의존하나요?</>}
-        description={<>사소해 보이는 전달 누락과 반복 확인이 쌓이면<br/>매장의 시간과 매출 손실로 이어집니다.</>}
+        description={<>사소해 보이는 전달 누락과 반복 확인이 쌓이면<br className="br-wide"/>{' '}매장의 시간과 매출 손실로 이어집니다.</>}
       />
       <div className="problem-grid">
         {problemItems.map((item) => (
@@ -187,7 +187,7 @@ function FeaturesSection() {
         light
         label="EVERYTHING IN ONE FLOW"
         title={<>매장에 필요한 모든 기능을<br/>가볍고 빠르게.</>}
-        description="복잡한 ERP가 아니라, 바쁜 현장에서 매일 사용할 수 있는 모바일 운영 도구입니다."
+        description={<>복잡한 ERP가 아니라, 바쁜 현장에서<br className="br-wide"/>{' '}매일 사용할 수 있는 모바일 운영 도구입니다.</>}
       />
       <div className="feature-grid">
         <article className="featured">
@@ -249,7 +249,7 @@ function CustomersSection() {
       <SectionHeading
         label="BUILT FOR SMALL STORES"
         title={<>이런 매장이라면<br/>StoreFlow가 필요합니다.</>}
-        description="직원이 교대로 근무하고, 사장님이 항상 현장에 있을 수 없는 소규모 오프라인 매장에 가장 잘 맞습니다."
+        description={<>직원이 교대로 근무하고, 사장님이 항상 현장에 있을 수 없는<br className="br-wide"/>{' '}소규모 오프라인 매장에 가장 잘 맞습니다.</>}
       />
       <div className="customer-grid">
         {customerItems.map((item) => (
@@ -284,7 +284,7 @@ function FlowSection() {
       <SectionHeading
         label="HOW IT WORKS"
         title={<>복잡한 설정 없이,<br/>현장 업무 그대로.</>}
-        description="문제가 생긴 순간부터 해결과 개선까지, StoreFlow가 하나의 흐름으로 이어줍니다."
+        description={<>문제가 생긴 순간부터 해결과 개선까지,<br className="br-wide"/>{' '}StoreFlow가 하나의 흐름으로 이어줍니다.</>}
       />
       <div className="flow-steps">
         {flowItems.map(([number, icon, title, description], index) => (
@@ -307,7 +307,7 @@ function ScreenPreviewSection({ onOpenPlan }) {
       <SectionHeading
         label="UI BLUEPRINT"
         title={<>실제 사용 흐름을 담은<br/>StoreFlow 화면 구상도</>}
-        description="핵심 화면 4개를 먼저 살펴보고, 전체 12개 화면에서 서비스의 구체적인 사용 흐름을 확인해 보세요."
+        description={<>핵심 화면 4개를 먼저 살펴보고, 전체 12개 화면에서<br className="br-wide"/>{' '}서비스의 구체적인 사용 흐름을 확인해 보세요.</>}
       />
       <div className="screen-preview-grid">
         {screenPreviewItems.map((item) => (
@@ -340,7 +340,7 @@ function DetailFeaturesSection() {
       <SectionHeading
         label="DETAILED FEATURES"
         title={<>매장 운영에 필요한 기능을<br/>더 구체적으로 살펴보세요.</>}
-        description="현장에서 자주 발생하는 업무를 여섯 가지 영역으로 정리해 StoreFlow 하나에서 자연스럽게 이어지도록 구성했습니다."
+        description={<>현장에서 자주 발생하는 업무를 여섯 가지 영역으로 정리해<br className="br-wide"/>{' '}StoreFlow 하나에서 자연스럽게 이어지도록 구성했습니다.</>}
       />
       <div className="detail-feature-grid">
         {detailFeatureItems.map((item) => (

@@ -2005,3 +2005,9 @@ center / contain no-repeat;
         padding-bottom: 130px;
     }
 }
+
+@media (max-width: 680px) {
+    .br-wide {
+        display: none;
+    }
+}
