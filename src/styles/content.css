@@ -668,6 +668,7 @@ textarea {
 
 .problem-answer {
     max-width: 1120px;
+    margin-top: 80px;
     padding: 30px 34px 34px;
     border: 1px solid var(--ppt-sky);
     border-radius: 14px;
@@ -685,6 +686,7 @@ textarea {
     .problem-answer {
         flex-direction: column;
         gap: 12px;
+        margin-top: 60px;
         padding: 24px 22px 26px;
     }
 
