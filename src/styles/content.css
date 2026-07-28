@@ -673,9 +673,27 @@ textarea {
     border-radius: 14px;
 }
 
+.problem-answer p {
+    font-size: 28px;
+}
+
+.problem-answer b {
+    font-size: 34px;
+}
+
 @media (max-width: 680px) {
     .problem-answer {
+        flex-direction: column;
+        gap: 12px;
         padding: 24px 22px 26px;
+    }
+
+    .problem-answer p {
+        font-size: 26px;
+    }
+
+    .problem-answer b {
+        font-size: 30px;
     }
 }
 
