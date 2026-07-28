@@ -1986,3 +1986,22 @@ center / contain no-repeat;
         padding-bottom: 92px;
     }
 }
+
+.cta {
+    padding-top: 220px;
+    padding-bottom: 220px;
+}
+
+@media (max-width: 960px) {
+    .cta {
+        padding-top: 160px;
+        padding-bottom: 160px;
+    }
+}
+
+@media (max-width: 680px) {
+    .cta {
+        padding-top: 130px;
+        padding-bottom: 130px;
+    }
+}
