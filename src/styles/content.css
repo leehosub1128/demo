@@ -709,6 +709,31 @@ textarea {
     color: var(--ppt-cream);
 }
 
+.feature-grid article:not(:nth-child(2)) > p,
+.feature-grid article:not(:nth-child(2)) > div > p {
+    color: var(--muted);
+}
+
+.chart-label {
+    color: var(--muted);
+}
+
+.avatars b {
+    color: var(--ppt-cream);
+}
+
+.wide-ui span {
+    color: var(--ppt-blue) !important;
+}
+
+.wide-ui b {
+    color: var(--ink);
+}
+
+.wide-ui small {
+    color: var(--muted);
+}
+
 .detail-features {
     background: #F2F8FC;
 }
