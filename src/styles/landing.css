@@ -139,7 +139,7 @@
     font-size:18px;
     color:var(--mint)
 }.hero h1{
-    font-size:clamp(41.3px,4.025vw,60.2px);
+    font-size:clamp(61.95px,6.0375vw,90.3px);
     letter-spacing:-3.5px;
     line-height:1.12;
     margin:25px 0 22px;
@@ -1095,7 +1095,7 @@
     padding-left:20px;
     padding-right:20px
 }.hero h1{
-    font-size:clamp(36px,calc(12.86vw - 5.14px),45px);
+    font-size:clamp(54px,calc(19.29vw - 7.71px),67.5px);
     letter-spacing:-0.06em
 }.hero-copy>p{
     font-size:26px
