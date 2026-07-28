@@ -2011,3 +2011,19 @@ center / contain no-repeat;
         display: none;
     }
 }
+
+.impact {
+    padding-bottom: 230px;
+}
+
+@media (max-width: 960px) {
+    .impact {
+        padding-bottom: 170px;
+    }
+}
+
+@media (max-width: 680px) {
+    .impact {
+        padding-bottom: 140px;
+    }
+}
