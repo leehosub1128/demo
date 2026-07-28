@@ -1884,3 +1884,28 @@ center / contain no-repeat;
 .flow-steps article > b {
     letter-spacing: -0.025em;
 }
+
+.impact-metrics strong {
+    width: 52px;
+    height: 52px;
+    flex: 0 0 52px;
+    border-radius: 13px;
+    font-size: 26px;
+}
+
+.impact-metrics article {
+    gap: 18px;
+    align-items: flex-start;
+}
+
+@media (min-width: 961px) {
+    .impact {
+        padding: 90px max(7vw, 70px);
+        gap: 72px;
+        grid-template-columns: 0.88fr 1.12fr;
+    }
+
+    .impact-metrics {
+        gap: 14px;
+    }
+}
