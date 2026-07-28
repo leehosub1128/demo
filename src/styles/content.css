@@ -666,6 +666,18 @@ textarea {
     background: #faf9f5;
 }
 
+.problem-answer {
+    padding: 30px 34px 34px;
+    border: 1px solid var(--ppt-sky);
+    border-radius: 14px;
+}
+
+@media (max-width: 680px) {
+    .problem-answer {
+        padding: 24px 22px 26px;
+    }
+}
+
 .features {
     background: var(--ppt-blue);
 }
