@@ -1913,3 +1913,22 @@ center / contain no-repeat;
 .flow-steps article {
     padding: 30px 26px 34px;
 }
+
+.flow-steps {
+    max-width: 1120px;
+}
+
+.flow-steps article {
+    border-radius: 15px;
+}
+
+@media (min-width: 961px) {
+    .flow-steps {
+        gap: 40px;
+    }
+
+    .flow-step-wrap > i {
+        right: -44px;
+        width: 48px;
+    }
+}
