@@ -264,13 +264,13 @@ function CustomersSection() {
       <div className="use-case">
         <div>
           <span>BEFORE</span>
-          <h3>“오후 피크에 시럽이 떨어졌는데<br/>단체 대화방 메시지를 늦게 봤어요.”</h3>
+          <h3>“오후 피크에 시럽이 떨어졌는데<br className="br-uc"/>{' '}단체 대화방 메시지를 늦게 봤어요.”</h3>
           <p>판매 기회를 놓치고, 다음 근무자에게도 같은 상황을 다시 설명해야 합니다.</p>
         </div>
         <i>→</i>
         <div>
           <span>WITH STOREFLOW</span>
-          <h3>사진으로 등록하고 담당자를 지정해<br/>처리 완료까지 한 화면에서 확인합니다.</h3>
+          <h3>사진으로 등록하고 담당자를 지정해<br className="br-uc"/>{' '}처리 완료까지 한 화면에서 확인합니다.</h3>
           <p>처리 이력은 자동으로 남고, 반복되는 재고 이슈는 향후 개선 데이터가 됩니다.</p>
         </div>
       </div>

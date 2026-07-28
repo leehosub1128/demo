@@ -2027,3 +2027,17 @@ center / contain no-repeat;
         padding-bottom: 140px;
     }
 }
+
+.use-case h3 {
+    font-size: 30px;
+}
+
+.br-uc {
+    display: none;
+}
+
+@media (min-width: 1360px) {
+    .br-uc {
+        display: inline;
+    }
+}
