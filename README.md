@@ -4,7 +4,7 @@
 
 ## 로컬 실행
 
-저장소 루트에서 다음 명령을 실행한 뒤 http://localhost:3000 을 엽니다.
+저장소 루트에서 다음 명령을 실행한 뒤 `http://localhost:3000`을 엽니다.
 
 ```sh
 npm ci
@@ -15,6 +15,6 @@ npm start
 
 ## 관련 코드
 
-- [모바일 앱](https://github.com/leehosub1128/goods-back/tree/portfolio/storeflow/frontend)
-- [백엔드 API](https://github.com/leehosub1128/goods-back/tree/portfolio/storeflow/backend)
+- [모바일 앱](https://github.com/leehosub1128/storeflow/tree/main/frontend)
+- [백엔드 API](https://github.com/leehosub1128/storeflow/tree/main/backend)
 - [담당 역할과 검증 과정](https://project-notes-portfolio.vercel.app/#project/storeflow)
